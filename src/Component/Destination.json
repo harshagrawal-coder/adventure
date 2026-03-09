@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "name": "Taj Mahal, Agra",
+    "image": "https://incredibleindia.org/content/dam/incredible-india-v2/10-things-to-do/Agra-Taj-Mahal-UNESCO.jpg",
+    "days": "1-2 days",
+    "location": "Agra, Uttar Pradesh",
+    "prec": "World-famous white marble mausoleum, UNESCO site, symbol of love.",
+    "priceRange": "₹1200–₹3000",
+    "bestTimeToVisit": "October to March",
+    "rating": 4.6,
+    "topAttractions": [
+      "Taj Mahal",
+      "Agra Fort",
+      "Fatehpur Sikri",
+      "Mehtab Bagh Viewpoint",
+      "Jama Masjid Agra"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Goa Beaches",
+    "image": "https://incredibleindia.org/content/dam/incredible-india-v2/10-things-to-do/Goa-Beaches.jpg",
+    "days": "3-5 days",
+    "location": "Goa",
+    "prec": "Top beach destination known for nightlife, churches, and sunsets.",
+    "priceRange": "₹2000–₹6000",
+    "bestTimeToVisit": "November to February",
+    "rating": 4.5,
+    "topAttractions": [
+      "Baga Beach",
+      "Calangute Beach",
+      "Aguada Fort",
+      "Dudhsagar Waterfalls",
+      "Basilica of Bom Jesus"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Shimla",
+    "image": "https://incredibleindia.org/content/dam/incredible-india-v2/10-things-to-do/Shimla.jpg",
+    "days": "2-4 days",
+    "location": "Himachal Pradesh",
+    "prec": "Cool hill station with colonial charm and mountain views.",
+    "priceRange": "₹1500–₹5000",
+    "bestTimeToVisit": "March to June & December to January",
+    "rating": 4.4,
+    "topAttractions": [
+      "Mall Road",
+      "Jakhoo Temple",
+      "Kufri",
+      "Christ Church",
+      "Green Valley"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Kashmir – Srinagar & Gulmarg",
+    "image": "https://incredibleindia.org/content/dam/incredible-india-v2/10-things-to-do/Kashmir-Gulmarg.jpg",
+    "days": "4-7 days",
+    "location": "Jammu & Kashmir",
+    "prec": "Heaven on Earth with mountains, lakes, and snow adventures.",
+    "priceRange": "₹4000–₹10,000",
+    "bestTimeToVisit": "March to June & September to November",
+    "rating": 4.7,
+    "topAttractions": [
+      "Dal Lake Shikara Ride",
+      "Gulmarg Gondola",
+      "Pahalgam Valley",
+      "Sonamarg Meadows",
+      "Nishat & Shalimar Gardens"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Kerala Backwaters",
+    "image": "https://incredibleindia.org/content/dam/incredible-india-v2/10-things-to-do/Kerala-Backwaters.jpg",
+    "days": "3-6 days",
+    "location": "Kerala",
+    "prec": "Houseboats, greenery, tea plantations, and beaches.",
+    "priceRange": "₹2500–₹8000",
+    "bestTimeToVisit": "November to February",
+    "rating": 4.6,
+    "topAttractions": [
+      "Alleppey Backwaters",
+      "Munnar Tea Gardens",
+      "Kovalam Beach",
+      "Thekkady Wildlife Sanctuary",
+      "Varkala Cliff Beach"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Tamil Nadu Temples",
+    "image": "https://incredibleindia.org/content/dam/incredible-india-v2/10-things-to-do/Tamil-Nadu-Meenakshi-Temple.jpg",
+    "days": "3-6 days",
+    "location": "Tamil Nadu",
+    "prec": "Historic temples, culture, and architectural wonders.",
+    "priceRange": "₹1500–₹5000",
+    "bestTimeToVisit": "October to March",
+    "rating": 4.5,
+    "topAttractions": [
+      "Meenakshi Temple",
+      "Rameswaram Temple",
+      "Brihadeeswarar Temple",
+      "Marina Beach",
+      "Ooty Hill Station"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Rajasthan – Jaipur & Udaipur",
+    "image": "https://incredibleindia.org/content/dam/incredible-india-v2/10-things-to-do/Rajasthan-Jaipur.jpg",
+    "days": "4-7 days",
+    "location": "Rajasthan",
+    "prec": "Palaces, lakes, deserts, and royal culture.",
+    "priceRange": "₹2500–₹9000",
+    "bestTimeToVisit": "October to March",
+    "rating": 4.6,
+    "topAttractions": [
+      "Amber Fort",
+      "City Palace Jaipur",
+      "Hawa Mahal",
+      "Lake Pichola Udaipur",
+      "Jaisalmer Desert Safari"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Varanasi",
+    "image": "https://incredibleindia.org/content/dam/incredible-india-v2/10-things-to-do/Varanasi-Ganga-Aarti.jpg",
+    "days": "2-4 days",
+    "location": "Uttar Pradesh",
+    "prec": "Spiritual capital of India with ancient ghats and temples.",
+    "priceRange": "₹1000–₹3000",
+    "bestTimeToVisit": "October to March",
+    "rating": 4.5,
+    "topAttractions": [
+      "Ganga Aarti at Dashashwamedh Ghat",
+      "Kashi Vishwanath Temple",
+      "Assi Ghat",
+      "Sarnath",
+      "Manikarnika Ghat"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Gujarat – Rann of Kutch",
+    "image": "https://incredibleindia.org/content/dam/incredible-india-v2/10-things-to-do/Gujarat-Rann-of-Kutch.jpg",
+    "days": "3-5 days",
+    "location": "Gujarat",
+    "prec": "White desert, cultural festival, handicrafts.",
+    "priceRange": "₹2000–₹6000",
+    "bestTimeToVisit": "November to February",
+    "rating": 4.4,
+    "topAttractions": [
+      "White Rann Desert",
+      "Rann Utsav",
+      "Kalo Dungar",
+      "Bhuj Palace",
+      "Mandvi Beach"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Sikkim – Gangtok",
+    "image": "https://incredibleindia.org/content/dam/incredible-india-v2/10-things-to-do/Sikkim.jpg",
+    "days": "4-6 days",
+    "location": "Sikkim",
+    "prec": "Snow mountains, lakes, monasteries, ropeways.",
+    "priceRange": "₹3000–₹8000",
+    "bestTimeToVisit": "March to June & October to December",
+    "rating": 4.7,
+    "topAttractions": [
+      "Tsomgo Lake",
+      "Nathula Pass",
+      "MG Road Gangtok",
+      "Rumtek Monastery",
+      "Ravangla Buddha Park"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Meghalaya – Shillong",
+    "image": "https://incredibleindia.org/content/dam/incredible-india-v2/10-things-to-do/Meghalaya.jpg",
+    "days": "3-5 days",
+    "location": "Meghalaya",
+    "prec": "Waterfalls, caves, root bridges, green landscapes.",
+    "priceRange": "₹2500–₹7000",
+    "bestTimeToVisit": "September to May",
+    "rating": 4.6,
+    "topAttractions": [
+      "Cherrapunji",
+      "Living Root Bridge",
+      "Umiam Lake",
+      "Elephant Falls",
+      "Dawki Crystal River"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Assam – Kaziranga",
+    "image": "https://incredibleindia.org/content/dam/incredible-india-v2/10-things-to-do/Kaziranga.jpg",
+    "days": "2-3 days",
+    "location": "Assam",
+    "prec": "Home of the one-horned rhino and wildlife safaris.",
+    "priceRange": "₹2000–₹5000",
+    "bestTimeToVisit": "November to April",
+    "rating": 4.5,
+    "topAttractions": [
+      "Kaziranga National Park Safari",
+      "Brahmaputra River",
+      "Tea Gardens",
+      "Kakochang Waterfall",
+      "Orang National Park"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Mizoram – Aizawl",
+    "image": "https://incredibleindia.org/content/dam/incredible-india-v2/10-things-to-do/Mizoram.jpg",
+    "days": "3-5 days",
+    "location": "Mizoram",
+    "prec": "Peaceful hills, culture, scenic viewpoints.",
+    "priceRange": "₹2500–₹6500",
+    "bestTimeToVisit": "October to March",
+    "rating": 4.4,
+    "topAttractions": [
+      "Aizawl Viewpoints",
+      "Durtlang Hills",
+      "Solomon Temple",
+      "Reiek Village",
+      "Vantawng Waterfall"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Nagaland – Kohima",
+    "image": "https://incredibleindia.org/content/dam/incredible-india-v2/10-things-to-do/Nagaland.jpg",
+    "days": "3-4 days",
+    "location": "Nagaland",
+    "prec": "Tribal culture and festivals.",
+    "priceRange": "₹2500–₹6000",
+    "bestTimeToVisit": "October to February",
+    "rating": 4.5,
+    "topAttractions": [
+      "Hornbill Festival",
+      "Kohima War Cemetery",
+      "Dzükou Valley Trek",
+      "Catholic Cathedral",
+      "Kisama Heritage Village"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Darjeeling",
+    "image": "https://incredibleindia.org/content/dam/incredible-india-v2/10-things-to-do/Darjeeling.jpg",
+    "days": "3-5 days",
+    "location": "West Bengal",
+    "prec": "Tea gardens, toy train, mountain views.",
+    "priceRange": "₹2500–₹5500",
+    "bestTimeToVisit": "March to June & October to December",
+    "rating": 4.6,
+    "topAttractions": [
+      "Tiger Hill Sunrise",
+      "Darjeeling Toy Train",
+      "Batasia Loop",
+      "Tea Estates",
+      "Peace Pagoda"
+    ]
+  }
+]
